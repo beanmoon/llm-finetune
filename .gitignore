@@ -1,0 +1,8 @@
+eval_results
+output
+mmmu_eval_results
+mmmu_results
+mmmu_test_results
+**/__pycache__
+data
+.cursor

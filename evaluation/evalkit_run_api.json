@@ -1,0 +1,28 @@
+{
+    "model": {
+        "__MODEL_NAME__": {
+            "class": "Qwen3VLAPI",
+            "model": "__MODEL_NAME__",
+            "api_base": "__API_BASE__",
+            "key": "EMPTY",
+            "use_custom_prompt": true,
+            "temperature": 0.7,
+            "max_tokens": 1024,
+            "top_p": 0.8,
+            "top_k": 20,
+            "presence_penalty": 1.5,
+            "repetition_penalty": 1.0,
+            "img_size": -1,
+            "img_detail": "high",
+            "retry": 3,
+            "timeout": 300,
+            "verbose": false
+        }
+    },
+    "data": {
+        "MMBench_DEV_EN_V11": {
+            "class": "ImageMCQDataset",
+            "dataset": "MMBench_DEV_EN_V11"
+        }
+    }
+}
